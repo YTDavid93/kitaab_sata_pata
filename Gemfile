@@ -53,7 +53,7 @@ group :development, :test do
 end
 
 # flexible authentication for rails with warden
-gem "devise", "~> 5.0", ">= 5.0.3"
+gem "devise", "~> 5.0"
 
 # JWT authentication for devise with configurable strategies
 gem "devise-jwt", "~> 0.13.0"
